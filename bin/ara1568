@@ -1,0 +1,9 @@
+#!/bin/sh
+# ARA 1568 Academic Integrity Guide launcher: builds the Go binary on first use / when sources change.
+set -eu
+ROOT=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BIN="$ROOT/bin/.ara1568-bin"
+if [ ! -x "$BIN" ] || [ -n "$(find "$ROOT" -maxdepth 1 -name '*.go' -newer "$BIN" -print -quit)" ]; then
+  (cd "$ROOT" && go build -o "$BIN" .)
+fi
+exec "$BIN" "$@"
