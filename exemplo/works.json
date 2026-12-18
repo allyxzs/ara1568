@@ -1,0 +1,34 @@
+{
+  "works": [
+    {
+      "id": "W1",
+      "title": "Rivers and Cities",
+      "totalClaims": 40,
+      "citedClaims": 34,
+      "paraphrases": 10,
+      "paraphrasesCited": 9,
+      "totalWords": 2000,
+      "quotedWords": 160,
+      "sources": 12,
+      "peerReviewedSources": 8,
+      "similarityPct": 9,
+      "aiUsed": true,
+      "aiDisclosed": true
+    },
+    {
+      "id": "W2",
+      "title": "Draft essay",
+      "totalClaims": 25,
+      "citedClaims": 12,
+      "paraphrases": 12,
+      "paraphrasesCited": 4,
+      "totalWords": 1500,
+      "quotedWords": 520,
+      "sources": 5,
+      "peerReviewedSources": 1,
+      "similarityPct": 28,
+      "aiUsed": true,
+      "aiDisclosed": false
+    }
+  ]
+}
